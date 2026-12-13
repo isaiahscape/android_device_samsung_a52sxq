@@ -2790,7 +2790,7 @@
     </path>
 
     <path name="speaker">
-        <path name="spk" />
+        <path name="dual-spk" />
     </path>
 
     <path name="speaker2">
@@ -2833,7 +2833,7 @@
     </path>
 
     <path name="speaker-and-headphones">
-        <path name="spk-ear" />
+        <path name="dual-spk-ear" />
         <ctl name="RX_RX0 HPH Digital Volume" value="45" />
         <ctl name="RX_RX1 HPH Digital Volume" value="45" />
     </path>
@@ -2845,7 +2845,7 @@
     </path>
 
     <path name="speaker-and-bt-sco">
-        <path name="spk" />
+        <path name="dual-spk" />
     </path>
 
     <path name="dual-speaker-and-bt-sco">
@@ -2853,7 +2853,7 @@
     </path>
 
     <path name="speaker-and-bt-sco-wb">
-        <path name="spk" />
+        <path name="dual-spk" />
     </path>
 
     <path name="dual-speaker-and-bt-sco-wb">
@@ -2861,7 +2861,7 @@
     </path>
 
     <path name="speaker-and-headphones-bt-sco">
-        <path name="spk-ear" />
+        <path name="dual-spk-ear" />
         <ctl name="RX_RX0 HPH Digital Volume" value="86" />
         <ctl name="RX_RX1 HPH Digital Volume" value="86" />
     </path>
@@ -2873,7 +2873,7 @@
     </path>
 
     <path name="speaker-and-headphones-bt-sco-wb">
-        <path name="spk-ear" />
+        <path name="dual-spk-ear" />
         <ctl name="RX_RX0 HPH Digital Volume" value="86" />
         <ctl name="RX_RX1 HPH Digital Volume" value="86" />
     </path>
@@ -4397,4 +4397,301 @@
     <path name="call-proxy-in">
     </path>
 
+    <!-- Output devices needed by the OSS HAL -->
+    <path name="headphones">
+        <path name="headset" />
+    </path>
+
+    <path name="headphones-44.1">
+        <path name="headset" />
+    </path>
+
+    <path name="line">
+        <path name="headset" />
+    </path>
+
+    <path name="speaker-safe">
+        <path name="speaker" />
+    </path>
+
+    <path name="speaker-reverse">
+        <path name="speaker" />
+    </path>
+
+    <path name="speaker-and-line">
+        <path name="speaker-and-headphones" />
+    </path>
+
+    <path name="speaker-safe-and-headphones">
+        <path name="speaker-and-headphones" />
+    </path>
+
+    <path name="speaker-safe-and-line">
+        <path name="speaker-and-headphones" />
+    </path>
+
+    <path name="speaker-and-bt-sco-swb">
+        <path name="speaker-and-bt-sco-wb" />
+    </path>
+
+    <path name="speaker-safe-and-bt-sco">
+        <path name="speaker-and-bt-sco" />
+    </path>
+
+    <path name="speaker-safe-and-bt-sco-wb">
+        <path name="speaker-and-bt-sco-wb" />
+    </path>
+
+    <path name="speaker-safe-and-bt-sco-swb">
+        <path name="speaker-and-bt-sco-wb" />
+    </path>
+
+    <path name="speaker-safe-and-bt-a2dp">
+        <path name="speaker-and-bt-a2dp" />
+    </path>
+
+    <path name="speaker-safe-and-usb-headphones">
+        <path name="speaker-and-usb-headphones" />
+    </path>
+
+    <path name="spkr-gain-in-headphone-combo">
+    </path>
+
+    <path name="spkr-safe-gain-in-headphone-combo">
+    </path>
+
+    <path name="spkr-gain-in-line-combo">
+    </path>
+
+    <path name="spkr-safe-gain-in-line-combo">
+    </path>
+
+    <path name="speaker-gain-default">
+    </path>
+
+    <path name="voice-handset">
+        <path name="call-handset" />
+    </path>
+
+    <path name="voice-hac-handset">
+        <path name="call-handset-hac" />
+    </path>
+
+    <path name="voice-speaker">
+        <path name="call-dual-speaker" />
+    </path>
+
+    <path name="voice-headphones">
+        <path name="call-headset" />
+    </path>
+
+    <path name="voice-headset">
+        <path name="call-headset" />
+    </path>
+
+    <path name="voice-line">
+        <path name="call-headset" />
+    </path>
+
+    <path name="voice-tty-full-headphones">
+        <path name="call-tty-full" />
+    </path>
+
+    <path name="voice-tty-full-headset">
+        <path name="call-tty-full" />
+    </path>
+
+    <path name="voice-tty-vco-headphones">
+        <path name="call-tty-headset" />
+    </path>
+
+    <path name="voice-tty-hco-handset">
+        <path name="call-tty-handset" />
+    </path>
+
+    <path name="voip-handset">
+        <path name="voip-comm-handset" />
+    </path>
+
+    <path name="voip-speaker">
+        <path name="voip-comm-dual-speaker" />
+    </path>
+
+    <path name="voip-headphones">
+        <path name="voip-comm-headset" />
+    </path>
+
+    <!-- Input devices -->
+    <path name="handset-mic">
+        <path name="rec-main-mic" />
+    </path>
+
+    <path name="speaker-mic">
+        <path name="rec-main-mic" />
+    </path>
+
+    <path name="headset-mic">
+        <path name="rec-headset-mic" />
+    </path>
+
+    <path name="unprocessed-headset-mic">
+        <path name="rec-headset-mic" />
+    </path>
+
+    <!-- Mono camcorder -->
+    <path name="camcorder-mic">
+        <path name="camcorder-main-mic" />
+        <ctl name="TX_DEC0 Volume" value="117" />
+    </path>
+
+    <path name="voice-rec-mic">
+        <path name="vr-main-mic" />
+    </path>
+
+    <path name="unprocessed-mic">
+        <path name="unprocessed-main-mic" />
+    </path>
+
+    <path name="voice-speaker-mic">
+        <path name="call-headphone-mic" />
+    </path>
+
+    <path name="voice-headset-mic">
+        <path name="call-headset-mic" />
+    </path>
+
+    <path name="voice-tty-full-headset-mic">
+        <path name="call-tty-full-mic" />
+    </path>
+
+    <path name="voice-tty-vco-handset-mic">
+        <path name="call-tty-vco-mic" />
+    </path>
+
+    <path name="voice-tty-hco-headset-mic">
+        <path name="call-tty-headset-mic" />
+    </path>
+
+    <!-- Dual-mic devices -->
+    <path name="dmic-endfire">
+        <path name="voip-comm-handset-mic" />
+        <ctl name="TX_DEC0 Volume" value="110" />
+        <ctl name="TX_DEC1 Volume" value="110" />
+    </path>
+
+    <path name="speaker-dmic-endfire">
+        <path name="voip-comm-dual-speaker-mic" />
+        <ctl name="TX_DEC0 Volume" value="110" />
+        <ctl name="TX_DEC1 Volume" value="104" />
+    </path>
+
+    <!-- Stereo recording -->
+    <path name="main-mic-dual-channel">
+        <ctl name="TX_CDC_DMA_TX_3 Channels" value="Two" />
+        <ctl name="TX DEC0 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX0" value="SWR_MIC0" />
+        <ctl name="TX_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="TX DEC1 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX1" value="SWR_MIC0" />
+        <ctl name="TX_AIF1_CAP Mixer DEC1" value="1" />
+        <ctl name="ADC1 ChMap" value="SWRM_TX1_CH1" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <ctl name="HDR12 MUX" value="NO_HDR12" />
+        <ctl name="TX_DEC0 Volume" value="117" />
+        <ctl name="TX_DEC1 Volume" value="117" />
+        <ctl name="ADC1 Volume" value="0" />
+    </path>
+
+    <path name="handset-stereo-dmic-ef">
+        <path name="main-mic-dual-channel" />
+    </path>
+
+    <path name="speaker-stereo-dmic-ef">
+        <path name="main-mic-dual-channel" />
+    </path>
+
+    <!-- USECASE_VOICE_CALL -->
+    <path name="voice-call">
+        <path name="voicemmode1-call" />
+    </path>
+
+    <path name="voice-call hearing-aid">
+        <path name="voicemmode1-call hearing-aid" />
+    </path>
+
+    <path name="voice-call call-proxy">
+        <path name="voicemmode1-call call-proxy" />
+    </path>
+
+    <path name="voice-call headphones">
+        <path name="voicemmode1-call headphones" />
+    </path>
+
+    <path name="voice-call headset">
+        <path name="voicemmode1-call headset" />
+    </path>
+
+    <path name="voice-call bt-sco">
+        <path name="voicemmode1-call bt-sco" />
+    </path>
+
+    <path name="voice-call bt-sco-wb">
+        <path name="voicemmode1-call bt-sco-wb" />
+    </path>
+
+    <path name="voice-call bt-sco-swb">
+        <path name="voicemmode1-call bt-sco-swb" />
+    </path>
+
+    <path name="voice-call afe-proxy">
+        <path name="voicemmode1-call afe-proxy" />
+    </path>
+
+    <path name="voice-call usb-headphones">
+        <path name="voicemmode1-call usb-headphones" />
+    </path>
+
+    <path name="voice-call usb-headset">
+        <path name="voicemmode1-call usb-headset" />
+    </path>
+
+    <path name="voice-call usb-hco">
+        <path name="voicemmode1-call usb-hco" />
+    </path>
+
+    <path name="voice-call display-port-and-usb-headset-mic">
+        <path name="voicemmode1-call display-port-and-usb-headset-mic" />
+    </path>
+
+    <path name="voice-call display-port1-and-usb-headset-mic">
+        <path name="voicemmode1-call display-port1-and-usb-headset-mic" />
+    </path>
+
+    <path name="voice-call display-port">
+        <path name="voicemmode1-call display-port" />
+    </path>
+
+    <path name="voice-call display-port1">
+        <path name="voicemmode1-call display-port1" />
+    </path>
+
+    <path name="voice-call voice-speaker-vbat">
+        <path name="voicemmode1-call voice-speaker-vbat" />
+    </path>
+
+    <path name="voice-call voice-speaker-2-vbat">
+        <path name="voicemmode1-call voice-speaker-2-vbat" />
+    </path>
+
+    <path name="voice-call voice-speaker-stereo-vbat">
+        <path name="voicemmode1-call voice-speaker-stereo-vbat" />
+    </path>
+
+    <path name="voice-call speaker">
+        <path name="voicemmode1-call speaker" />
+    </path>
+
+    <path name="voice-speaker-stereo">
+        <path name="call-dual-speaker" />
+    </path>
 </mixer>

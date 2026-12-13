@@ -1,3 +1,6 @@
+# Audio
+ro.hardware.audio_amplifier=a52sxq
+
 # Bluetooth
 bluetooth.device.default_name=Galaxy A52s 5G
 
